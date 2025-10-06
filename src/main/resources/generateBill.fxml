@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.ColorAdjust?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane prefHeight="516.0" prefWidth="700.0" style="-fx-background-color: linear-gradient(to top, #b6fcca,#f7faf9);" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.pharma.controllers.generateBill">
+   <children>
+      <ImageView fitHeight="477.0" fitWidth="424.0" layoutX="168.0" layoutY="14.0" opacity="0.1" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/MHI_Logo.png" />
+         </image>
+      </ImageView>
+      <Text fill="#02462f" layoutX="54.0" layoutY="64.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MHI Pharma" wrappingWidth="220.53668975830078">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="21.0" />
+         </font>
+      </Text>
+      <Text fx:id="billFrom" fill="#02462f" layoutX="54.0" layoutY="150.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Bll From" wrappingWidth="122.1366958618164">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fill="#02462f" layoutX="275.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Ship To" wrappingWidth="122.1366958618164">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="18.0" />
+         </font>
+      </Text>
+      <Text fill="#02462f" layoutX="519.0" layoutY="152.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Date" wrappingWidth="122.1366958618164">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="18.0" />
+         </font>
+      </Text>
+      <Separator layoutX="54.0" layoutY="257.0" prefHeight="0.0" prefWidth="594.0" style="-fx-background-color: gray;" />
+      <Separator layoutX="54.0" layoutY="303.0" prefHeight="0.0" prefWidth="594.0" style="-fx-background-color: gray;" />
+      <Text fill="#02462f" layoutX="54.0" layoutY="287.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TOTAL : " wrappingWidth="220.53668975830078">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="21.0" />
+         </font>
+      </Text>
+      <Label fx:id="pr" alignment="CENTER" layoutX="355.0" layoutY="265.0" prefHeight="34.0" prefWidth="229.0" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="15.0" />
+         </font>
+      </Label>
+      <Separator layoutX="54.0" layoutY="452.0" prefHeight="0.0" prefWidth="594.0" style="-fx-background-color: gray;" />
+      <ImageView fitHeight="81.0" fitWidth="75.0" layoutX="566.0" layoutY="357.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/pharmacy.png" />
+         </image>
+         <effect>
+            <ColorAdjust brightness="0.81" contrast="1.0" hue="-1.0" saturation="-1.0" />
+         </effect>
+      </ImageView>
+      <Text fill="#02462f" layoutX="566.0" layoutY="445.0" strokeType="OUTSIDE" strokeWidth="0.0" text="MHI Pharma" wrappingWidth="102.1366958618164">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="13.0" />
+         </font>
+      </Text>
+      <TextField fx:id="billFrom" layoutX="54.0" layoutY="170.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="name" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <TextField fx:id="billFromAdd" layoutX="54.0" layoutY="203.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="address" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <TextField fx:id="shipToAdd" layoutX="275.0" layoutY="203.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="address" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <TextField fx:id="shipTo" layoutX="275.0" layoutY="170.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="name" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <TextField fx:id="date" layoutX="516.0" layoutY="170.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="date" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <TextField fx:id="shipToPhone" layoutX="516.0" layoutY="203.0" maxHeight="-Infinity" maxWidth="-Infinity" prefHeight="10.0" prefWidth="160.0" promptText="phone" styleClass="anchorPaneee" stylesheets="@CSS/adminLogin.css" />
+      <Button fx:id="add" layoutX="193.0" layoutY="269.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="122.0" text="Add">
+         <font>
+            <Font name="Berlin Sans FB" size="15.0" />
+         </font>
+      </Button>
+      <TextField fx:id="drugName" layoutX="241.0" layoutY="357.0" prefHeight="25.0" prefWidth="186.0" />
+   </children>
+</AnchorPane>
